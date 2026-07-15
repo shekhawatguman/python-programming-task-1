@@ -1,0 +1,33 @@
+{
+    "assistant_name": "Jarvis",
+
+    "voice": {
+        "rate": 170,
+        "volume": 1.0
+    },
+
+    "weather": {
+        "api_key": "YOUR_OPENWEATHERMAP_API_KEY",
+        "default_city": "New Delhi"
+    },
+
+    "email": {
+        "sender_email": "your_email@gmail.com",
+        "app_password": "your_app_password"
+    },
+
+    "custom_commands": {
+        "good morning": "Good morning! Have a wonderful day.",
+        "good night": "Good night. Sleep well.",
+        "how are you": "I am doing great. Thank you for asking.",
+        "who made you": "I was created using Python.",
+        "your name": "My name is Jarvis.",
+        "tell me a joke": "Why don't programmers like nature? It has too many bugs.",
+        "thank you": "You're welcome.",
+        "open google": "https://www.google.com",
+        "open youtube": "https://www.youtube.com",
+        "open github": "https://github.com"
+    }
+}
+
+pip install -r requirements.txt

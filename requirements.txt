@@ -1,0 +1,9 @@
+SpeechRecognition
+pyttsx3
+PyAudio
+requests
+nltk
+transformers
+torch
+wikipedia
+python-dotenv
